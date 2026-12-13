@@ -1,0 +1,2607 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c1514a6bd24e1e882cebbe1904ce04, type: 3}
+  m_Name: nt-pixel-no-1
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TMP_FontAsset
+  m_Version: 1.1.0
+  m_FaceInfo:
+    m_FaceIndex: 0
+    m_FamilyName: Inter
+    m_StyleName: Regular
+    m_PointSize: 90
+    m_Scale: 1
+    m_UnitsPerEM: 2816
+    m_LineHeight: 108.920456
+    m_AscentLine: 87.1875
+    m_CapLine: 66
+    m_MeanLine: 49
+    m_Baseline: 0
+    m_DescentLine: -21.732954
+    m_SuperscriptOffset: 87.1875
+    m_SuperscriptSize: 0.5
+    m_SubscriptOffset: -21.732954
+    m_SubscriptSize: 0.5
+    m_UnderlineOffset: -17.897728
+    m_UnderlineThickness: 6.1363635
+    m_StrikethroughOffset: 19.6
+    m_StrikethroughThickness: 6.1363635
+    m_TabWidth: 25
+  m_Material: {fileID: 4471257748847163473}
+  m_SourceFontFileGUID: ae924551ae9174f1483906e08d741608
+  m_CreationSettings:
+    sourceFontFileName: 
+    sourceFontFileGUID: ae924551ae9174f1483906e08d741608
+    faceIndex: 0
+    pointSizeSamplingMode: 0
+    pointSize: 90
+    padding: 1
+    paddingMode: 1
+    packingMode: 0
+    atlasWidth: 256
+    atlasHeight: 256
+    characterSetSelectionMode: 0
+    characterSequence: 32 - 126, 160, 8203, 8230, 9633
+    referencedFontAssetGUID: 
+    referencedTextAssetGUID: 
+    fontStyle: 0
+    fontStyleModifier: 0
+    renderMode: 4122
+    includeFontFeatures: 0
+  m_SourceFontFile: {fileID: 0}
+  m_SourceFontFilePath: 
+  m_AtlasPopulationMode: 0
+  InternalDynamicOS: 0
+  m_GlyphTable:
+  - m_Index: 1
+    m_Metrics:
+      m_Width: 0
+      m_Height: 0
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 0
+      m_HorizontalAdvance: 13
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 46
+      m_Width: 1
+      m_Height: 1
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 2
+    m_Metrics:
+      m_Width: 9
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 13
+    m_GlyphRect:
+      m_X: 167
+      m_Y: 32
+      m_Width: 8
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 3
+    m_Metrics:
+      m_Width: 13
+      m_Height: 10
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 17
+    m_GlyphRect:
+      m_X: 38
+      m_Y: 77
+      m_Width: 13
+      m_Height: 8
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 4
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 1
+      m_Y: 185
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 5
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 1
+      m_Y: 216
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 6
+    m_Metrics:
+      m_Width: 30
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 34
+    m_GlyphRect:
+      m_X: 1
+      m_Y: 123
+      m_Width: 29
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 7
+    m_Metrics:
+      m_Width: 30
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 34
+    m_GlyphRect:
+      m_X: 20
+      m_Y: 88
+      m_Width: 29
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 8
+    m_Metrics:
+      m_Width: 5
+      m_Height: 10
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 8
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 247
+      m_Width: 4
+      m_Height: 8
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 9
+    m_Metrics:
+      m_Width: 13
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 17
+    m_GlyphRect:
+      m_X: 159
+      m_Y: 63
+      m_Width: 13
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 10
+    m_Metrics:
+      m_Width: 13
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 17
+    m_GlyphRect:
+      m_X: 145
+      m_Y: 225
+      m_Width: 13
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 11
+    m_Metrics:
+      m_Width: 21
+      m_Height: 22
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 26
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 168
+      m_Y: 117
+      m_Width: 21
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 12
+    m_Metrics:
+      m_Width: 21
+      m_Height: 22
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 26
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 145
+      m_Y: 125
+      m_Width: 21
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 13
+    m_Metrics:
+      m_Width: 9
+      m_Height: 18
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 9
+      m_HorizontalAdvance: 13
+    m_GlyphRect:
+      m_X: 235
+      m_Y: 210
+      m_Width: 8
+      m_Height: 16
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 14
+    m_Metrics:
+      m_Width: 17
+      m_Height: 5
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 17
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 17
+      m_Y: 247
+      m_Width: 17
+      m_Height: 4
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 15
+    m_Metrics:
+      m_Width: 9
+      m_Height: 9
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 9
+      m_HorizontalAdvance: 13
+    m_GlyphRect:
+      m_X: 1
+      m_Y: 247
+      m_Width: 8
+      m_Height: 8
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 16
+    m_Metrics:
+      m_Width: 17
+      m_Height: 35
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 26
+      m_Y: 1
+      m_Width: 17
+      m_Height: 33
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 17
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 28
+      m_Y: 185
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 18
+    m_Metrics:
+      m_Width: 17
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 237
+      m_Y: 148
+      m_Width: 17
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 19
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 28
+      m_Y: 216
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 20
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 32
+      m_Y: 119
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 21
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 51
+      m_Y: 87
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 22
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 32
+      m_Y: 150
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 23
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 59
+      m_Y: 46
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 24
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 76
+      m_Y: 1
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 25
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 55
+      m_Y: 181
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 26
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 55
+      m_Y: 212
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 27
+    m_Metrics:
+      m_Width: 9
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 13
+    m_GlyphRect:
+      m_X: 243
+      m_Y: 125
+      m_Width: 8
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 28
+    m_Metrics:
+      m_Width: 9
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 13
+    m_GlyphRect:
+      m_X: 246
+      m_Y: 63
+      m_Width: 8
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 29
+    m_Metrics:
+      m_Width: 13
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 17
+    m_GlyphRect:
+      m_X: 193
+      m_Y: 202
+      m_Width: 13
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 30
+    m_Metrics:
+      m_Width: 17
+      m_Height: 13
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 17
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 82
+      m_Y: 242
+      m_Width: 17
+      m_Height: 13
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 31
+    m_Metrics:
+      m_Width: 13
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 17
+    m_GlyphRect:
+      m_X: 220
+      m_Y: 225
+      m_Width: 13
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 32
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 59
+      m_Y: 118
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 33
+    m_Metrics:
+      m_Width: 30
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 34
+    m_GlyphRect:
+      m_X: 28
+      m_Y: 46
+      m_Width: 29
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 34
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 59
+      m_Y: 149
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 35
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 78
+      m_Y: 77
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 36
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 157
+      m_Y: 1
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 37
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 86
+      m_Y: 32
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 38
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 113
+      m_Y: 125
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 39
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 211
+      m_Y: 1
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 40
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 103
+      m_Y: 1
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 41
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 82
+      m_Y: 180
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 42
+    m_Metrics:
+      m_Width: 17
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 145
+      m_Y: 171
+      m_Width: 17
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 43
+    m_Metrics:
+      m_Width: 17
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 214
+      m_Y: 163
+      m_Width: 17
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 44
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 82
+      m_Y: 211
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 45
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 86
+      m_Y: 108
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 46
+    m_Metrics:
+      m_Width: 30
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 34
+    m_GlyphRect:
+      m_X: 45
+      m_Y: 1
+      m_Width: 29
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 47
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 86
+      m_Y: 139
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 48
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 105
+      m_Y: 63
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 49
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 113
+      m_Y: 32
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 50
+    m_Metrics:
+      m_Width: 26
+      m_Height: 39
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 1
+      m_Y: 49
+      m_Width: 25
+      m_Height: 37
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 51
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 130
+      m_Y: 1
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 52
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 109
+      m_Y: 170
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 53
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 109
+      m_Y: 201
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 54
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 113
+      m_Y: 94
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 55
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 234
+      m_Y: 1
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 56
+    m_Metrics:
+      m_Width: 30
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 34
+    m_GlyphRect:
+      m_X: 1
+      m_Y: 154
+      m_Width: 29
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 57
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 180
+      m_Y: 24
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 58
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 132
+      m_Y: 63
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 59
+    m_Metrics:
+      m_Width: 26
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 140
+      m_Y: 32
+      m_Width: 25
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 60
+    m_Metrics:
+      m_Width: 13
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 17
+    m_GlyphRect:
+      m_X: 160
+      m_Y: 225
+      m_Width: 13
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 61
+    m_Metrics:
+      m_Width: 17
+      m_Height: 35
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 1
+      m_Y: 88
+      m_Width: 17
+      m_Height: 33
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 62
+    m_Metrics:
+      m_Width: 13
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 17
+    m_GlyphRect:
+      m_X: 175
+      m_Y: 225
+      m_Width: 13
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 63
+    m_Metrics:
+      m_Width: 21
+      m_Height: 14
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 61
+      m_Y: 32
+      m_Width: 21
+      m_Height: 12
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 64
+    m_Metrics:
+      m_Width: 21
+      m_Height: 5
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 5
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 40
+      m_Width: 21
+      m_Height: 4
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 65
+    m_Metrics:
+      m_Width: 9
+      m_Height: 9
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 38
+      m_HorizontalAdvance: 13
+    m_GlyphRect:
+      m_X: 28
+      m_Y: 77
+      m_Width: 8
+      m_Height: 9
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 66
+    m_Metrics:
+      m_Width: 21
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 220
+      m_Y: 94
+      m_Width: 21
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 67
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 203
+      m_Y: 32
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 68
+    m_Metrics:
+      m_Width: 17
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 136
+      m_Y: 202
+      m_Width: 17
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 69
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 177
+      m_Y: 55
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 70
+    m_Metrics:
+      m_Width: 21
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 220
+      m_Y: 117
+      m_Width: 21
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 71
+    m_Metrics:
+      m_Width: 13
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 17
+    m_GlyphRect:
+      m_X: 190
+      m_Y: 225
+      m_Width: 13
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 72
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 226
+      m_Y: 32
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 73
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 200
+      m_Y: 63
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 74
+    m_Metrics:
+      m_Width: 9
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 13
+    m_GlyphRect:
+      m_X: 243
+      m_Y: 94
+      m_Width: 8
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 75
+    m_Metrics:
+      m_Width: 13
+      m_Height: 39
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 17
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 1
+      m_Width: 13
+      m_Height: 37
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 76
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 174
+      m_Y: 86
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 77
+    m_Metrics:
+      m_Width: 13
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 17
+    m_GlyphRect:
+      m_X: 205
+      m_Y: 225
+      m_Width: 13
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 78
+    m_Metrics:
+      m_Width: 34
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 38
+    m_GlyphRect:
+      m_X: 109
+      m_Y: 232
+      m_Width: 34
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 79
+    m_Metrics:
+      m_Width: 21
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 191
+      m_Y: 125
+      m_Width: 21
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 80
+    m_Metrics:
+      m_Width: 21
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 168
+      m_Y: 140
+      m_Width: 21
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 81
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 145
+      m_Y: 94
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 82
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 223
+      m_Y: 63
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 83
+    m_Metrics:
+      m_Width: 17
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 155
+      m_Y: 202
+      m_Width: 17
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 84
+    m_Metrics:
+      m_Width: 21
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 145
+      m_Y: 148
+      m_Width: 21
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 85
+    m_Metrics:
+      m_Width: 17
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 191
+      m_Y: 171
+      m_Width: 17
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 86
+    m_Metrics:
+      m_Width: 21
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 214
+      m_Y: 140
+      m_Width: 21
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 87
+    m_Metrics:
+      m_Width: 21
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 191
+      m_Y: 148
+      m_Width: 21
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 88
+    m_Metrics:
+      m_Width: 30
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 34
+    m_GlyphRect:
+      m_X: 180
+      m_Y: 1
+      m_Width: 29
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 89
+    m_Metrics:
+      m_Width: 21
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 168
+      m_Y: 163
+      m_Width: 21
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 90
+    m_Metrics:
+      m_Width: 21
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 25
+    m_GlyphRect:
+      m_X: 197
+      m_Y: 94
+      m_Width: 21
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 91
+    m_Metrics:
+      m_Width: 17
+      m_Height: 21
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 174
+      m_Y: 202
+      m_Width: 17
+      m_Height: 21
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 92
+    m_Metrics:
+      m_Width: 17
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 233
+      m_Y: 179
+      m_Width: 17
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 93
+    m_Metrics:
+      m_Width: 9
+      m_Height: 47
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 38
+      m_HorizontalAdvance: 13
+    m_GlyphRect:
+      m_X: 1
+      m_Y: 1
+      m_Width: 8
+      m_Height: 46
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 94
+    m_Metrics:
+      m_Width: 17
+      m_Height: 30
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 30
+      m_HorizontalAdvance: 21
+    m_GlyphRect:
+      m_X: 210
+      m_Y: 194
+      m_Width: 17
+      m_Height: 29
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 95
+    m_Metrics:
+      m_Width: 26
+      m_Height: 9
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 21
+      m_HorizontalAdvance: 29
+    m_GlyphRect:
+      m_X: 34
+      m_Y: 36
+      m_Width: 25
+      m_Height: 8
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  m_CharacterTable:
+  - m_ElementType: 1
+    m_Unicode: 32
+    m_GlyphIndex: 1
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 33
+    m_GlyphIndex: 2
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 34
+    m_GlyphIndex: 3
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 35
+    m_GlyphIndex: 4
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 36
+    m_GlyphIndex: 5
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 37
+    m_GlyphIndex: 6
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 38
+    m_GlyphIndex: 7
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 39
+    m_GlyphIndex: 8
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 40
+    m_GlyphIndex: 9
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 41
+    m_GlyphIndex: 10
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 42
+    m_GlyphIndex: 11
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 43
+    m_GlyphIndex: 12
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 44
+    m_GlyphIndex: 13
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 45
+    m_GlyphIndex: 14
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 46
+    m_GlyphIndex: 15
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 47
+    m_GlyphIndex: 16
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 48
+    m_GlyphIndex: 17
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 49
+    m_GlyphIndex: 18
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 50
+    m_GlyphIndex: 19
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 51
+    m_GlyphIndex: 20
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 52
+    m_GlyphIndex: 21
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 53
+    m_GlyphIndex: 22
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 54
+    m_GlyphIndex: 23
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 55
+    m_GlyphIndex: 24
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 56
+    m_GlyphIndex: 25
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 57
+    m_GlyphIndex: 26
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 58
+    m_GlyphIndex: 27
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 59
+    m_GlyphIndex: 28
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 60
+    m_GlyphIndex: 29
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 61
+    m_GlyphIndex: 30
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 62
+    m_GlyphIndex: 31
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 63
+    m_GlyphIndex: 32
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 64
+    m_GlyphIndex: 33
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 65
+    m_GlyphIndex: 34
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 66
+    m_GlyphIndex: 35
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 67
+    m_GlyphIndex: 36
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 68
+    m_GlyphIndex: 37
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 69
+    m_GlyphIndex: 38
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 70
+    m_GlyphIndex: 39
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 71
+    m_GlyphIndex: 40
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 72
+    m_GlyphIndex: 41
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 73
+    m_GlyphIndex: 42
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 74
+    m_GlyphIndex: 43
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 75
+    m_GlyphIndex: 44
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 76
+    m_GlyphIndex: 45
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 77
+    m_GlyphIndex: 46
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 78
+    m_GlyphIndex: 47
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 79
+    m_GlyphIndex: 48
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 80
+    m_GlyphIndex: 49
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 81
+    m_GlyphIndex: 50
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 82
+    m_GlyphIndex: 51
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 83
+    m_GlyphIndex: 52
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 84
+    m_GlyphIndex: 53
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 85
+    m_GlyphIndex: 54
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 86
+    m_GlyphIndex: 55
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 87
+    m_GlyphIndex: 56
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 88
+    m_GlyphIndex: 57
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 89
+    m_GlyphIndex: 58
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 90
+    m_GlyphIndex: 59
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 91
+    m_GlyphIndex: 60
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 92
+    m_GlyphIndex: 61
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 93
+    m_GlyphIndex: 62
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 94
+    m_GlyphIndex: 63
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 95
+    m_GlyphIndex: 64
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 96
+    m_GlyphIndex: 65
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 97
+    m_GlyphIndex: 66
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 98
+    m_GlyphIndex: 67
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 99
+    m_GlyphIndex: 68
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 100
+    m_GlyphIndex: 69
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 101
+    m_GlyphIndex: 70
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 102
+    m_GlyphIndex: 71
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 103
+    m_GlyphIndex: 72
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 104
+    m_GlyphIndex: 73
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 105
+    m_GlyphIndex: 74
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 106
+    m_GlyphIndex: 75
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 107
+    m_GlyphIndex: 76
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 108
+    m_GlyphIndex: 77
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 109
+    m_GlyphIndex: 78
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 110
+    m_GlyphIndex: 79
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 111
+    m_GlyphIndex: 80
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 112
+    m_GlyphIndex: 81
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 113
+    m_GlyphIndex: 82
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 114
+    m_GlyphIndex: 83
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 115
+    m_GlyphIndex: 84
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 116
+    m_GlyphIndex: 85
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 117
+    m_GlyphIndex: 86
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 118
+    m_GlyphIndex: 87
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 119
+    m_GlyphIndex: 88
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 120
+    m_GlyphIndex: 89
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 121
+    m_GlyphIndex: 90
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 122
+    m_GlyphIndex: 91
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 123
+    m_GlyphIndex: 92
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 124
+    m_GlyphIndex: 93
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 125
+    m_GlyphIndex: 94
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 126
+    m_GlyphIndex: 95
+    m_Scale: 1
+  m_AtlasTextures:
+  - {fileID: 3185257418880517708}
+  m_AtlasTextureIndex: 0
+  m_IsMultiAtlasTexturesEnabled: 0
+  m_GetFontFeatures: 1
+  m_ClearDynamicDataOnBuild: 0
+  m_AtlasWidth: 256
+  m_AtlasHeight: 256
+  m_AtlasPadding: 1
+  m_AtlasRenderMode: 4122
+  m_UsedGlyphRects:
+  - m_X: 0
+    m_Y: 0
+    m_Width: 10
+    m_Height: 48
+  - m_X: 0
+    m_Y: 48
+    m_Width: 27
+    m_Height: 39
+  - m_X: 10
+    m_Y: 0
+    m_Width: 15
+    m_Height: 39
+  - m_X: 10
+    m_Y: 39
+    m_Width: 23
+    m_Height: 6
+  - m_X: 10
+    m_Y: 45
+    m_Width: 3
+    m_Height: 3
+  - m_X: 25
+    m_Y: 0
+    m_Width: 19
+    m_Height: 35
+  - m_X: 0
+    m_Y: 87
+    m_Width: 19
+    m_Height: 35
+  - m_X: 0
+    m_Y: 122
+    m_Width: 31
+    m_Height: 31
+  - m_X: 19
+    m_Y: 87
+    m_Width: 31
+    m_Height: 31
+  - m_X: 27
+    m_Y: 45
+    m_Width: 31
+    m_Height: 31
+  - m_X: 33
+    m_Y: 35
+    m_Width: 27
+    m_Height: 10
+  - m_X: 27
+    m_Y: 76
+    m_Width: 10
+    m_Height: 11
+  - m_X: 37
+    m_Y: 76
+    m_Width: 15
+    m_Height: 10
+  - m_X: 44
+    m_Y: 0
+    m_Width: 31
+    m_Height: 31
+  - m_X: 0
+    m_Y: 153
+    m_Width: 31
+    m_Height: 31
+  - m_X: 0
+    m_Y: 184
+    m_Width: 27
+    m_Height: 31
+  - m_X: 0
+    m_Y: 215
+    m_Width: 27
+    m_Height: 31
+  - m_X: 0
+    m_Y: 246
+    m_Width: 10
+    m_Height: 10
+  - m_X: 10
+    m_Y: 246
+    m_Width: 6
+    m_Height: 10
+  - m_X: 16
+    m_Y: 246
+    m_Width: 19
+    m_Height: 6
+  - m_X: 27
+    m_Y: 184
+    m_Width: 27
+    m_Height: 31
+  - m_X: 27
+    m_Y: 215
+    m_Width: 27
+    m_Height: 31
+  - m_X: 31
+    m_Y: 118
+    m_Width: 27
+    m_Height: 31
+  - m_X: 50
+    m_Y: 86
+    m_Width: 27
+    m_Height: 31
+  - m_X: 31
+    m_Y: 149
+    m_Width: 27
+    m_Height: 31
+  - m_X: 58
+    m_Y: 45
+    m_Width: 27
+    m_Height: 31
+  - m_X: 60
+    m_Y: 31
+    m_Width: 23
+    m_Height: 14
+  - m_X: 75
+    m_Y: 0
+    m_Width: 27
+    m_Height: 31
+  - m_X: 54
+    m_Y: 180
+    m_Width: 27
+    m_Height: 31
+  - m_X: 54
+    m_Y: 211
+    m_Width: 27
+    m_Height: 31
+  - m_X: 58
+    m_Y: 117
+    m_Width: 27
+    m_Height: 31
+  - m_X: 58
+    m_Y: 148
+    m_Width: 27
+    m_Height: 31
+  - m_X: 77
+    m_Y: 76
+    m_Width: 27
+    m_Height: 31
+  - m_X: 85
+    m_Y: 31
+    m_Width: 27
+    m_Height: 31
+  - m_X: 102
+    m_Y: 0
+    m_Width: 27
+    m_Height: 31
+  - m_X: 81
+    m_Y: 179
+    m_Width: 27
+    m_Height: 31
+  - m_X: 81
+    m_Y: 210
+    m_Width: 27
+    m_Height: 31
+  - m_X: 81
+    m_Y: 241
+    m_Width: 19
+    m_Height: 15
+  - m_X: 85
+    m_Y: 107
+    m_Width: 27
+    m_Height: 31
+  - m_X: 85
+    m_Y: 138
+    m_Width: 27
+    m_Height: 31
+  - m_X: 104
+    m_Y: 62
+    m_Width: 27
+    m_Height: 31
+  - m_X: 112
+    m_Y: 31
+    m_Width: 27
+    m_Height: 31
+  - m_X: 129
+    m_Y: 0
+    m_Width: 27
+    m_Height: 31
+  - m_X: 108
+    m_Y: 169
+    m_Width: 27
+    m_Height: 31
+  - m_X: 108
+    m_Y: 200
+    m_Width: 27
+    m_Height: 31
+  - m_X: 108
+    m_Y: 231
+    m_Width: 36
+    m_Height: 23
+  - m_X: 112
+    m_Y: 93
+    m_Width: 27
+    m_Height: 31
+  - m_X: 131
+    m_Y: 62
+    m_Width: 27
+    m_Height: 31
+  - m_X: 139
+    m_Y: 31
+    m_Width: 27
+    m_Height: 31
+  - m_X: 156
+    m_Y: 0
+    m_Width: 23
+    m_Height: 31
+  - m_X: 112
+    m_Y: 124
+    m_Width: 23
+    m_Height: 31
+  - m_X: 179
+    m_Y: 0
+    m_Width: 31
+    m_Height: 23
+  - m_X: 210
+    m_Y: 0
+    m_Width: 23
+    m_Height: 31
+  - m_X: 233
+    m_Y: 0
+    m_Width: 23
+    m_Height: 31
+  - m_X: 179
+    m_Y: 23
+    m_Width: 23
+    m_Height: 31
+  - m_X: 166
+    m_Y: 31
+    m_Width: 10
+    m_Height: 31
+  - m_X: 202
+    m_Y: 31
+    m_Width: 23
+    m_Height: 31
+  - m_X: 176
+    m_Y: 54
+    m_Width: 23
+    m_Height: 31
+  - m_X: 158
+    m_Y: 62
+    m_Width: 15
+    m_Height: 31
+  - m_X: 225
+    m_Y: 31
+    m_Width: 23
+    m_Height: 31
+  - m_X: 199
+    m_Y: 62
+    m_Width: 23
+    m_Height: 31
+  - m_X: 173
+    m_Y: 85
+    m_Width: 23
+    m_Height: 31
+  - m_X: 144
+    m_Y: 93
+    m_Width: 23
+    m_Height: 31
+  - m_X: 222
+    m_Y: 62
+    m_Width: 23
+    m_Height: 31
+  - m_X: 245
+    m_Y: 62
+    m_Width: 10
+    m_Height: 31
+  - m_X: 196
+    m_Y: 93
+    m_Width: 23
+    m_Height: 31
+  - m_X: 167
+    m_Y: 116
+    m_Width: 23
+    m_Height: 23
+  - m_X: 144
+    m_Y: 124
+    m_Width: 23
+    m_Height: 23
+  - m_X: 219
+    m_Y: 93
+    m_Width: 23
+    m_Height: 23
+  - m_X: 242
+    m_Y: 93
+    m_Width: 10
+    m_Height: 31
+  - m_X: 219
+    m_Y: 116
+    m_Width: 23
+    m_Height: 23
+  - m_X: 242
+    m_Y: 124
+    m_Width: 10
+    m_Height: 23
+  - m_X: 190
+    m_Y: 124
+    m_Width: 23
+    m_Height: 23
+  - m_X: 167
+    m_Y: 139
+    m_Width: 23
+    m_Height: 23
+  - m_X: 144
+    m_Y: 147
+    m_Width: 23
+    m_Height: 23
+  - m_X: 213
+    m_Y: 139
+    m_Width: 23
+    m_Height: 23
+  - m_X: 190
+    m_Y: 147
+    m_Width: 23
+    m_Height: 23
+  - m_X: 167
+    m_Y: 162
+    m_Width: 23
+    m_Height: 23
+  - m_X: 236
+    m_Y: 147
+    m_Width: 19
+    m_Height: 31
+  - m_X: 144
+    m_Y: 170
+    m_Width: 19
+    m_Height: 31
+  - m_X: 213
+    m_Y: 162
+    m_Width: 19
+    m_Height: 31
+  - m_X: 190
+    m_Y: 170
+    m_Width: 19
+    m_Height: 31
+  - m_X: 232
+    m_Y: 178
+    m_Width: 19
+    m_Height: 31
+  - m_X: 209
+    m_Y: 193
+    m_Width: 19
+    m_Height: 31
+  - m_X: 144
+    m_Y: 224
+    m_Width: 15
+    m_Height: 31
+  - m_X: 135
+    m_Y: 201
+    m_Width: 19
+    m_Height: 23
+  - m_X: 154
+    m_Y: 201
+    m_Width: 19
+    m_Height: 23
+  - m_X: 159
+    m_Y: 224
+    m_Width: 15
+    m_Height: 31
+  - m_X: 173
+    m_Y: 201
+    m_Width: 19
+    m_Height: 23
+  - m_X: 174
+    m_Y: 224
+    m_Width: 15
+    m_Height: 31
+  - m_X: 189
+    m_Y: 224
+    m_Width: 15
+    m_Height: 31
+  - m_X: 192
+    m_Y: 201
+    m_Width: 15
+    m_Height: 23
+  - m_X: 204
+    m_Y: 224
+    m_Width: 15
+    m_Height: 31
+  - m_X: 219
+    m_Y: 224
+    m_Width: 15
+    m_Height: 23
+  - m_X: 234
+    m_Y: 209
+    m_Width: 10
+    m_Height: 18
+  m_FreeGlyphRects:
+  - m_X: 13
+    m_Y: 45
+    m_Width: 14
+    m_Height: 3
+  - m_X: 25
+    m_Y: 35
+    m_Width: 8
+    m_Height: 4
+  - m_X: 19
+    m_Y: 118
+    m_Width: 12
+    m_Height: 4
+  - m_X: 37
+    m_Y: 86
+    m_Width: 13
+    m_Height: 1
+  - m_X: 44
+    m_Y: 31
+    m_Width: 16
+    m_Height: 4
+  - m_X: 31
+    m_Y: 180
+    m_Width: 23
+    m_Height: 4
+  - m_X: 50
+    m_Y: 117
+    m_Width: 8
+    m_Height: 1
+  - m_X: 52
+    m_Y: 76
+    m_Width: 25
+    m_Height: 10
+  - m_X: 83
+    m_Y: 31
+    m_Width: 2
+    m_Height: 14
+  - m_X: 58
+    m_Y: 179
+    m_Width: 23
+    m_Height: 1
+  - m_X: 16
+    m_Y: 252
+    m_Width: 65
+    m_Height: 4
+  - m_X: 35
+    m_Y: 246
+    m_Width: 46
+    m_Height: 10
+  - m_X: 54
+    m_Y: 242
+    m_Width: 27
+    m_Height: 14
+  - m_X: 77
+    m_Y: 107
+    m_Width: 8
+    m_Height: 10
+  - m_X: 85
+    m_Y: 62
+    m_Width: 19
+    m_Height: 14
+  - m_X: 85
+    m_Y: 169
+    m_Width: 23
+    m_Height: 10
+  - m_X: 100
+    m_Y: 241
+    m_Width: 8
+    m_Height: 15
+  - m_X: 104
+    m_Y: 93
+    m_Width: 8
+    m_Height: 14
+  - m_X: 202
+    m_Y: 23
+    m_Width: 8
+    m_Height: 8
+  - m_X: 176
+    m_Y: 31
+    m_Width: 3
+    m_Height: 23
+  - m_X: 199
+    m_Y: 54
+    m_Width: 3
+    m_Height: 8
+  - m_X: 173
+    m_Y: 62
+    m_Width: 3
+    m_Height: 23
+  - m_X: 248
+    m_Y: 31
+    m_Width: 8
+    m_Height: 31
+  - m_X: 255
+    m_Y: 31
+    m_Width: 1
+    m_Height: 225
+  - m_X: 196
+    m_Y: 85
+    m_Width: 3
+    m_Height: 8
+  - m_X: 167
+    m_Y: 93
+    m_Width: 6
+    m_Height: 23
+  - m_X: 190
+    m_Y: 116
+    m_Width: 6
+    m_Height: 8
+  - m_X: 112
+    m_Y: 155
+    m_Width: 32
+    m_Height: 14
+  - m_X: 213
+    m_Y: 124
+    m_Width: 6
+    m_Height: 15
+  - m_X: 252
+    m_Y: 93
+    m_Width: 4
+    m_Height: 54
+  - m_X: 236
+    m_Y: 139
+    m_Width: 6
+    m_Height: 8
+  - m_X: 232
+    m_Y: 162
+    m_Width: 4
+    m_Height: 16
+  - m_X: 251
+    m_Y: 178
+    m_Width: 5
+    m_Height: 78
+  - m_X: 209
+    m_Y: 170
+    m_Width: 4
+    m_Height: 23
+  - m_X: 100
+    m_Y: 255
+    m_Width: 156
+    m_Height: 1
+  - m_X: 100
+    m_Y: 254
+    m_Width: 44
+    m_Height: 2
+  - m_X: 139
+    m_Y: 93
+    m_Width: 5
+    m_Height: 108
+  - m_X: 135
+    m_Y: 124
+    m_Width: 9
+    m_Height: 77
+  - m_X: 135
+    m_Y: 224
+    m_Width: 9
+    m_Height: 7
+  - m_X: 163
+    m_Y: 170
+    m_Width: 4
+    m_Height: 31
+  - m_X: 163
+    m_Y: 185
+    m_Width: 27
+    m_Height: 16
+  - m_X: 207
+    m_Y: 201
+    m_Width: 2
+    m_Height: 23
+  - m_X: 228
+    m_Y: 193
+    m_Width: 4
+    m_Height: 31
+  - m_X: 219
+    m_Y: 247
+    m_Width: 37
+    m_Height: 9
+  - m_X: 228
+    m_Y: 209
+    m_Width: 6
+    m_Height: 15
+  - m_X: 234
+    m_Y: 227
+    m_Width: 22
+    m_Height: 29
+  - m_X: 244
+    m_Y: 209
+    m_Width: 12
+    m_Height: 47
+  m_FontFeatureTable:
+    m_MultipleSubstitutionRecords: []
+    m_LigatureSubstitutionRecords: []
+    m_GlyphPairAdjustmentRecords: []
+    m_MarkToBaseAdjustmentRecords: []
+    m_MarkToMarkAdjustmentRecords: []
+  m_ShouldReimportFontFeatures: 0
+  m_FallbackFontAssetTable: []
+  m_FontWeightTable:
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  fontWeights: []
+  normalStyle: 0
+  normalSpacingOffset: 0
+  boldStyle: 0.75
+  boldSpacing: 7
+  italicStyle: 35
+  tabSize: 10
+  m_fontInfo:
+    Name: 
+    PointSize: 0
+    Scale: 0
+    CharacterCount: 0
+    LineHeight: 0
+    Baseline: 0
+    Ascender: 0
+    CapHeight: 0
+    Descender: 0
+    CenterLine: 0
+    SuperscriptOffset: 0
+    SubscriptOffset: 0
+    SubSize: 0
+    Underline: 0
+    UnderlineThickness: 0
+    strikethrough: 0
+    strikethroughThickness: 0
+    TabWidth: 0
+    Padding: 0
+    AtlasWidth: 0
+    AtlasHeight: 0
+  m_glyphInfoList: []
+  m_KerningTable:
+    kerningPairs: []
+  fallbackFontAssets: []
+  atlas: {fileID: 0}
+--- !u!28 &3185257418880517708
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: nt-pixel-no-1 Atlas
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 256
+  m_Height: 256
+  m_CompleteImageSize: 65536
+  m_MipsStripped: 0
+  m_TextureFormat: 1
+  m_MipCount: 1
+  m_IsReadable: 0
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 0
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 0
+  m_PlatformBlob: 
+  image data: 65536
+  _typelessdata: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000c8f98889000000585b2398900000006d000000000000ffffffffffffffff0000000000000000000000000000ffffff00000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000ffffffffff0000ffffffffffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000ffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f10102000000000000012000000000000000000000000000ffffffffffffffffffff00000000000000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff0000000000ffff000000000000000000000000000000000000000000ff00000000000000000000000000000000000000000000ffffffff000000000000000000000000000000000000000000000000ff0101012000000000810101800000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00ffffffffffffffff000000000000000000ffffff0000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff0000000000000000000000000000ffffffffffffffffff000000000000ffffffffffff00000000000000000000000000000000ffffffffffffff0000000000ffffffffff0000ffffffffffffff000000000000000002000000f101010104000000fd010101080000ffffff00000000000000000000000000000000ffffffffffffffffffff00000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffff0000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f901800000c10100e101000000e1010101000000ffffffffffffffffffff00000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffffffffffff00ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff0000000000000000ffffffffffffffff00000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000081200000012000ff0140000081080000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffff00000000000000000000000000000000000000000000ffffffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff000000000000000000000000ffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000e11000ff01000000c11000ff01400000000000000000000000000000ffffffffffffffffffff000000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000ffffffffffffffffff00ffffff0000000000000000000000000000000000ffffffffffff00000000000000ffffffffffffffffffffffffffff000000000000000000000000ffffffffff000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000ffffffffffff00000000000000000000000000000000000000c8f9888900000000c8f98889000000fd020000ffffffff0000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ff0000ffffff000000000000000000000000000000000000000000000000ff0000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff000000000000000000000000000000000000000000ffffffffffffffffffff0000000000000000ffffff000000000000000000000000000000000000000000000000000000000000ffffff0000000000000000000000000000000000585b239890000000ddff000000000000000000ffffffff00000000000000000000000000000000000000ffffffffffff000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffff0000000000000000000000000000000000000000ffffffffffffff000000ffffffffffffffffffffffffff000000000000000000ff000000000000000000000000000000000000000000000000ffffffff0000000000000000000000000000000000000000ffffff0000ff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000020000ff0100e110000000ff020000000000000000ffffffffffffffffffff00000000000000000000ffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000ffffffffffffff0000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000000000000200020000000200020000000200020000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c8f9888900000000c8f9888900000000000000000000000000000000000000ffffffffffffffffffff0000000000ffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000ffffffffffffffffffff0000ffffffffffffffff0000000000000000000000ffffffffffffffffffffffffff000000ffffffffffffffffffffffff00000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000ffffffffffffffff0000000000000000ffffffffffffff000000ffffffffffffff000000000000000002000200585b2398900000009dff0000000000ffffffffffffffff0000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ff0000ffffffffffffffff00000000000000000000000000000000000000ffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffff000000000000000000000000000000000000000000000000ffff0000ffffffffffffffffffffff000000000000000000000000ffffffffffffff00000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000010120000101200000000200020000000000ffffffffff000000000000000000000000000000000000000000ffffff000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff000000ffffffff0000ffffffffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff0000000000000000000000000000000000200001012000010120000101200001012000000000000000000000ffffffffffffffffffffff00000000000000ffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffff0000000000000000ff0000000000000000000000ffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff0000ffffffffffffff0000000000000000f1200000f1200000f1200000f120000101000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000ffffff0000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ff0000ffffffffff000000000000000000000000000000000000f1200000f1200000f1200000f1200000000000000000000000000000000000000000000000ffffffffffffffffffff0000ffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff0000ffffff0000000000ffffffffffffffff0000000000000000000000ffffffffffffffffffff00000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff00000000000000000000000000000000000000f1200000f1200000f1200000f12000000000ffffffffffffffffffff000000000000ffffffffffffffff000000000000ffffffffffffffffffffffffffffffff00000000000000ffff0000ffffffff00ffffffffffffffff0000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000ff00000000000000000000000000000000000000000000ffffffffffffffffff0000ffffffffffffffffffffff000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff0000ffffffffffffff0000000000000000000000c8f9888900000000f1200000f1200000ffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff000000000000ffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff00000000000000000000000000000000000000001fff00000000000000c8f98889000000000000000000000000000000ffffffffffffffffffff0000000000ffff0000ffffffffffffffffffffffffffffffffffffffffffffffff000000ffffffffffffffffffffffffffff00ffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000ffffffffffffffffffffff000000000000000000ffffffffffffffffffffffffffff000000000000000000000000000000ff0000000000000000000000000000ffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff000000000000000000000000000000000000f1200000f1200000f12000305b2398900000ffffffff00000000ffffffffffffffff000000000000000000000000000000ffffffffffffff00000000000000ffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffff00000000000000ffffffffff00000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffff0000ffffffff0000ffffffffffffff0000000000000000ffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffffffffffff00000000000000ffffffffffffffffffff000000ffffffffffffffff0000000000ffffffffffffffffffffffffffffff00000000000000ffffff0000ffffffffffffffffff00ffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000ffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff00000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffffffffffff0000ffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000ffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff0000ffffffffffffff0000000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000000000ffffffffffffffffffff0000ff0000ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00ffffffffff0000ffffffffffffffffffffffffffffffffffffffffffff0000000000ffffffffffff000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffffffffffff0000ffffffffffffffff00ffffffffffffffff0000000000000000000000000000ffffffffffff0000000000000000ffffffffffffffffffffff0000ffffffff00ffffffffffffffffffffffffffffffffffffffff0000ff000000000000000000000000ffffffffffffffffffffffff0000000000000000000000000000000000000000ffffff0000000000000000000000000000ffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffffffffffffffff000000ffffffffffffffffffffffffffffffffffffffffff0000ffffff0000ffffff0000000000000000000000000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff0000ffffffffffffff0000000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffff0000000000000000ffffff0000ffffffffffffffffffffffffffff00ffffffffffffffffffff0000ffffff00000000000000000000000000000000ffffffffffff0000000000ffffffffffffffffff0000000000000000000000ffffffffff0000000000000000ffffffffffffffff00000000000000000000ffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffffffffffff0000ffffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffff00000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000ffffffffffffff0000000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000ffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff0000ffff0000000000000000000000000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000ffffffffffffffff0000ffffffffff00000000000000000000000000000000000000000000ffffffffff0000ffffffffffffff0000000000000000000000000000000000000000f04a65ceff00000000000000000000000000000000000000000000000000000000000000900000008d00000000000000585b2398900000009d000000000000ffffffffffffffff00000000ffffffffff00000000000000000000ffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffff000000000000000000ffffffffffffff00000000000000000000000000000000ffff000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000058b511989000000000c8f98889000000585b23980000ffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff0000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000ffffffffffffff0000ffffff00000000000000000000000000000000000000ffffff00000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000188145989000000000c8f98889000000000000ffffffffffffffffff00000000ffffffffffff00000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff00000000ffff000000ffffffffffffffff0000000000000000000000000000ffffffffffffffffffffffffffffff000000000000000000000000ffffffff000000000000000000000000000000ffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000f10102000000585b2398900000005d000000ff000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000ffffffffff000000000000000000000000000000000000ffffffffffffffffff00000000000000000000000000000000000000000000ffffffffff0000105983ceff0000000000000000ffffffff0000000000ffffffffffffffff0000000000000000ff018000000000000001800000000000000180000000ffffffffffffffff0000000000ffffffffffffff00000000000000000000ffffffffff0000ff0000ffffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000ffffffffffffffff000000000000000000000000ffffffffffffff000000ffffffffffffffff000000000000000000ffffffffffffffffffffffffff0000000000000000000000000000ffff0000000000000000000000000000ffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffff000001200000000000ff01400000000000ff01400000000000ff000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff00000000000000000000000000000000ffffffffffffffffffffff0000000000000000000000000000000000000000ffffffffffffff000020d162ceff0000000000000000ffff00000000000000000000000000000000000000000000000000fd01200000000000fd01200000000000fd0000ffffffffffffffff000000000000ffffffffffffff00000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffff000000000000000000000000000000000000000000000000000000ffffffffffffffff000000ffffffffffffffff00000000ffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffff000000000000000000000000000000000000000000ffffffffffffffff00000000ffffffffffffff000000f109100000000000f901100000000000f90110000000ff00000000000000000000000000000000000000ff00000000000000000000ffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000ffffffffff00000000ffffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000000000000000000000000000000000ffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000080000000000f11d080000000000f10908000000000000ffffffffffff0000000000000000ffffffffffffff00000000000000000000ffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000ffffffffffffffff000000000000000000000000000000ffffffffffffffffff000000ffffffffff0000ffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffffffffffffff000000000000000000ff00c00022f800000000000000ffffffffffffff00000000000000000000000000000000000000e13f040000000000e11d040000000000e11d0000ffff000000000000000000000000000000ffffffff00000000000000000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000ffffffffffffffff000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffff000000000000000000000000000000ffffffffffffffffff00000000007048bdceff00000000000000000000000000000000ffffffffffffffff00000000ff0000c180020000000000c13f020000000000c13f0200000000ffffffff000000000000000000ffffffffffffffff00000000000000000000ffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff000000000000ffffffff00000000000000000000000000000000000000000000000000000000ffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000818001000000000081800100000000000000ffffff000000000000000000000000ffffffffffff00000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff00000000ffffffffffffffff00000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000ffffffffffffffffffff0000000000000060df64ceff0000000000000000ffff000000ffffffffffffffff000000000000000000000000020081800000000001008180000000000100810000ffffff00000000000000000000ffffffffffffffff00000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff0000ffff0000000000000000000000000000000000000000000000000000ffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000c140000000ff0200c140000000ff0200c18000000000ffffffffff0000000000ffffffffffffffffffffff0000000000000000000000ffffffffffffff00000000000000000000000000000000000000ffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000ffffffffff0000000000ffffffffffffffff000000000000000000000000000000ffffffffffffffffffffffffffffffffffffff00000000000000000000ffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fd0400e120000000fd0400e120000000ff040000ff000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff00000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000ff00bb00fd0000000000000000ffffffffffffffff0000ffffffffffffffff0000000000ff00000000000000c8f9888900000000c8f98889000000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffff00000000000000000000ffffff0000ffffffffffffffff0000000000000000000000000000ffffffffffffffffff000000000000ffffffffffffffff0000000000000000ffffffffffffffffffffffffffffffffffffffff000000000000000000ffffffffffffffffff0000000000000000ffff00008fff000040fe000000000000000000000000000000000000000000000000000000000000ffffff0000f11000f9080000305b2398900000004f000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffffffffffff000000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffff00000000000000000000000000000000000000000000000000000000910000000000000000ffffff0000000000000000000000000000000000000000ffffffffffff0000000000000000000000ffffffff0000ffffffffffffffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000ffffffffff0000ffffffffffffffff000000000000000000000000ffffffffffffffffffffffffff00000000000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffff000000000000000000ffffffffffffffffffff000000000000ffffffffffff0000f0000000000000000000000000000000000000ffffffffffffffffff00ffffffffff00000000ffffffffffffff0000000000000000000000ff000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000ffffffffffffffffff0000000000000000ff000000000000000000ffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000000000ff0000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000ffffffffffffffff00ffffffffffffffff00000000000000000000ffffffffffffffffffffffffffffffffff00000000000000000000ffffffffffffffffffffffffffffffffffffff000000000000000000ffffffffffffffffff0000000000ffffffffffffffffffff000000000000000000000000000000ffffffffffffffffff0000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000ffffffffffffffff00000000000000000000ffffffffffffff00000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fe000000fd00000000000000000000000000000000000000000000000000000000000000ffff00000000000000000000ffffffffffffffff000000ffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffff000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000ffffffffffffffffffffffffffffffffff0000000000000000ffffffffffffffffffffffffffffffffffffffffff000000000000ffffffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffff00000000ffffffffffffffffff000000000000806eabceff00000000000000000000000000000000000000000000000000000000000000ffffffffffff00000000000000000000ffffffffff000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000ffffffffffffffffff000000000000000000ffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000ffff00000000000000000000000000000000000000000000000000ffff0000000000000000000000000000000000000000000000000000ffffffffffffff000000000000ffffffffffffffff00000000000000000000ffff0000ffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffffff00000000000000ffffffffffffffffffffffffffffffff000000000000ffffffffffffffffffffffffffffffffffffffffffffffff000000ffffffffffffffffffffffffff0000000000000000000000000000ffffffffff000000ffffffffffffffffff00000000000000000000809d64ceff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000ffffffffffffffffff000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffff00000000000000000000000000ffffffffffffffffffff0000000000000000000000000000000000000000000000ffffffff0000000000000000000000000000000000000000000000ffffffff00000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000ffffffffffffffff00000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffffffffffffff000000000000000000000000ffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffff00000000000000000000000000000000ffffff00ffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff000000000000000000ffffffffffffffffff00000000000000000000000000000000000000ffffffffff00000000000000000000ffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffff00000000000000000000000000000000ffffffffff000000000000000000000000000000000000000000ffffffffffff000000000000000000000000000000000000000000ffffffffffff0000fe000000fd0000000000000000000000000000000000ffffffffffffff00000000000000ffffffffffff000000000000000000ffffffffffff0000ff000000000000000000000000000000000000000000000000000000000000ffffffffffff0000000000000000000000000000ffffffffff0000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff00000000000000000000000000000000000000ffffffffffffffffffff000000000000000000000000000000000000000000ff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff000000000000000000ffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff0000ffffffffffffffffffffff0000000000000000000000000000000000000000ffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffff000000000000000000000000000000ffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff000000000000000000000000000000ffffffffffffffffffffffffffffffff0000000000ffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffffff0000ffffffffffffffffffffff0000000000000000000000000000000000ffffffffffffff000000000000ffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000ffffffff0000000000ffffffffff0000000000000000ffffffffffffffffffffff0000000000000000000000ffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff000000000000000000ffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000ffff0000000000ffffffffffffffff0000000000000000000000000000000000000000ffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffff0000ffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff0000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000ffff00000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000ffffffffffff0000ffffff0000000000000000ffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff00000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffff000000000000ffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000ffffffffffffffffff000000000000000000ffffffffffffffff000000ffffffff00000000000000000000000000000000000000ffff00000000ffffffffffffffffffffff000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000000000000000000000000000ffffffffffffffffffffffff00000000000000000000000000ffffffffffffff0000000000000000ffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff0000ffffffffffffffff000000ffffffffff0000000000000000000000ffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000000000ffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffff000000000000ffffffffffffffffff00000000000000000000ffffffffffffffff00000000000000000000000000000000000000ffffffffffffffffff000000000000000000000000000000000000000000ffffffffffffffffff000000ffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffff00000000000000000000ffffffffffffffff000000ffffffffffff0000ffffff00000000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000ffffffffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000ffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000ffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000ffffffff0000000000ffffffffffffffffffff0000000000000000000000ffffffffffffff00000000000000000000ffff000000000000000000000000000000000000000000000000000000ffffffffffffffffffff00000000000000ffffffffff000000000000ffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff000000ffffffffffffffffffff000000000000000000000000ffffffffffffffff0000000000ffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000ffffff0000000000000000000000000000000000000000ffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff0000000000000000000000000000000000ffff00000000000000000000000000000000000000000000000000ffffff0000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000ffffffffffffffff00000000000000000000ffffffffffffffffffffff00000000000000000000ffffffffffffffff000000ffff00000000000000000000000000000000000000000000000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffff0000ffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000ffffffffffffffffffffff0000000000000000000000000000000000ffffff000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff0000ffffffffffffffff000000000000000000000000000000000000ffffffffffffffff000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ff0000ffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000ffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000ffffffffffffffffffffffff0000000000ffffffff00000000000000000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000080f545cfff000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffff0000000000000000000000ffffffffffffffffffffff00000000000000ffffff000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000ffffffffffffffff0000000000000000000000ffffffffffffff00000000000000000000000000ff0000ffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffff0000ff000000000000000000000020ec62ceff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff0000ffffffffffffff0000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000ffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffff000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff000000ffffffffffffff0000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff0000000000000000000000000000ffffffffffffffffffffffffffffffff000000000000000000000000000000000000ffffffffffffffff00000000000000000000ffffffffffff00000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffff0000ffffffff000000000000000000000000000000ffff0000000000ffffffffff0000000000000000000000ffffffffffffffffffffffffffffffffff000000000000000000ff000090000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff0000ffffffffffffffffffffffffffffffffff00000000000000000000ffff00000000000000000000000000000000000000000000000000ffff0000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffff000000000000ff000000ff0000000000000000000000000000000000ffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000f800000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000ffffffffff000000000000000000000000ffffffffffffffff00ffffffffffff0000ffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff00000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff0000000000000000000000000000000000ffffff000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffff0000000000ffffffffffffff00000000000000000000000000000000ffffffffff0000000000000000000000ffffffffff00000000000000000000000000000000000000ffffffff0000ffffffffffffffff000000ffffffffffffffffffff000000000000000000000000000000000000000000ffffffff000000000000ff000000fd000000f9000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff000000000000000000ffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000ffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffff000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00ffffffffffffffff000000000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000ffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000000000ffffffffffffffffffffffffff0000000000000000000000000000ffff00000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000ffffffff00000000ffffffffffffff00000000ffff0000000000ffffffffffffffffffffff000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffff0000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000ff0000ffffff00000000ffffffffffffff00000000ffffff0000000000ffffff000000000000000000000000ffffffffffff000000000000000000000000000000000000ffffffffff00000000000000000000000000ffffffff0000000000000000000000000000000000000000000000ffffffffff000000000000000000ffffffffffffff000000000000000000000000000000ffffffffffffffff00ffffff0000ffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000ffff00000000ffffffffffffff00000000ffffffff0000000000000000000000000000ffffffffffffffffffffffff0000ffffffffffffffffffff00000000000000000000000000ffff000000000000000000000000000000000000000000ffffffffff0000000000ffffffffffffffffffff00000000000000ffffffffffffffffff0000ffffffffff00ffffffffffffffff00000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000ffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000ffff0000000000000000000000000000000000ff00000000ffffffffffffff00000000ffffffffff0000000000000000ffffffffffffffffffffffffff000000000000000000000000000000000000000000000000ffffffff0000ffffffffffffffff000000000000000000000000000000000000000000000000ffffffffffffffffffffff000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000ffffff000000000000000000000000000000000000000000000000ffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff00000000000000000000ffffffffffffffffff00000000000000ffffffffffffff00000000ffffffffffff0000000000ffffffffff000000000000000000000000000000000000ff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000ffffffffff000000000000ffffffffffffffffffffffff00000000000000000000000000ffffffffffffff0000ffffffffffffffff00000000ffffffffffffffffffffffffff0000000000000000000000000000ffffffffffffffffffff0000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000ffffffffffffff000000000000000000000000000000000000000000000000ffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff000000000000000000ffffffffffffffffffffff000000000000ffffffffffffff0000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff0000ffffffffff000000ffffffffffffffffff0000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000000000ffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff00000000ffffffffffffffffffffffffffffff0000000000000000000000ffffff0000ffffffffffff000000ffffffffffffffff00000000000000000000ffffffffffffffffffff00000000000000000000000000000000000000000000000000ffffffff000000ffffffffffffffff0000000000000000000000000000000000ffffffffff000000000000000000000000000000000000000000000000ffffffffffffff00000000ffffffffffffff00000000000000000000ffffffffffffff000000000000ffffff0000009ff9ff00009c00b2e5b550d5b0a8c0da00fcfc9e0000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffff0000ff00000000000000000000000000000000000000000000ffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffff00000000000000000000000000000000ffffffffffffffff00ffffff0000000000000000ffffffffffff00000000ffffffffffffff000000000000ffffffffffffffffff00000000000000000000000000009ffcfffdfd98b3f8fffbfbfe9f00fefea0b300ffff0000000000000000ffff000000000000ffffffff000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000ffffffffffffffffff000000ffffffffffffff0000000000000000000000000000000000000000000000000000ff00000000000000000000ffffffffffffff000000ffffffffffffffff0000000000000000000000000000ffffffffffffffffff0000000000000000000000000000000000000000ffffffffff00000000ffffffffffffff00000000ff00000000000000000000000000000000000000ffffffff0000fefbfafcfdfefffefeb4b550deb0a8c0de00fafafd0000ffffffffffffff00000000000000000000000000000000000000ffffffffff0000ffffffffffff000000000000000000000000000000ffffffffffffffff0000000000ffffffffffffffff00000000000000000000000000000000ffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff00000000000000000000000000000000000000ffffffffffffffff000000000000000000ffffffff00000000ffffffffffffff00000000ffff000000ffffffffffffffff0000000000ffffffffffffff0000000000000000000101010100dc00cf0057c0f4e3f40000ffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffffffff0000000000ffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffffff00000000ffffffffffffffff00000000000000000000ffff00ffffffffffffffffff0000000000000000000000000000000000ffffff00000000ffffffffffffff00000000ffffff0000ffffffffff000000000000000000000000000000000000e85923989000000095ff00000000000084fe0000000000ffffffffffffffff00000000000000ffffffffffffffff00000000000000000000ffffffffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffff0000000000ffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff0000000000000000ffff00000000ffffffffffffff00000000ffffffff000000000000000000000000000000ffffffffffffffff0000888900000000c8f98889000000000000c1712000020000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000ffffffffffff00000000000000000000000000000000ffffff0000ffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff0000000000ffffffffffffffff00000000000000ffffffffff00ffffffffffffffffffff00000000000000000000000000ff00000000ffffffffffffff00000000ffffffffff0000ffffffffff00000000ffffffffffffffff0000000000000000305b2398900000006fff00000000000000c8f9000000000000ffffffff00000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffffffff00000000000000ffffff0000000000ffffffffffffffffffffffffffffffffffffffffffff00000000000000000000ffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff000000000000000000000000ffffffffffffff00000000ffffffffffff0000000000000000000000000000000000000000ffffff0000ffffffffffffffffffffffffffff00f9100000f9100000ffffffff00000000000000000000ffffffffffffffffffffffffffffff00000000ffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff0000000000ffffffffff00000000000000ffffffffffffffff00ffffffffffffffffffff00000000000000000000000000ffffffffffffff00000000ffffffffffffff000000000000000000000000ffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff00000000000000ffffff000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000ffffffffffffffffffffffffffffffff0000ffff00000000000000000000ffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000ffff0000000000000000000000000000000000ffff00000000000000000000ffffffffffffff00000000ffffffffffffff000000ff00000000ffffffffffffffff00000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffff00000000000000ffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffff00000000000000000000000000000000000000ffffffffffff00000000000000000000ffffffffffffffffff000000000000000000ffffffffffffffffffffffffffffff0000000000000000000000000000000000000000ffffffffffffffffffff00000000000000ff00000000000000ffffffffffffffffffff0000ffffffffffffffffff000000000000000000ffffffffffffff00000000ffffffffffffff00000000000000000000000000000000000000ffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000ff000000ffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff0000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff000000000000ffffffffffffffffffffffffffffffffffffffffff0000000000ffffffffff000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000ffffffffff00000000000000000000000000ffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff0000000000000000000000000000ffffffffffffffffffffffff0000ffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ff00000000000000000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff000000000000000000000000000000ffffffff00ffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffffff0000ffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000ffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffff000000ffffff000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff00000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffff0000000000000000000000ffffffffffffffffffffffffffffffffff0000000000000000ffffffffff0000000000000000000000000000000000000000ffffffffff00000000000000000000000000000000ffffffff000000000000000000000000000000000000000000000000000000000000ffffffffff000000000000000000000000ffffffffffffffffffffffff00000000000000000000ffffffffffffff0000ffffffffffffffff000000000000000000000000ffff000000000000000000000000000000000000000000ffffffff00000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000ffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000ffffff000000ffffffffffffffff00000000ffffff000000000000000000ffffffffffffffff0000ffffffff0000ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff000000000000ffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000ffffffffff000000000000000000ffffffffffffffffffffffff0000000000000000000000000000000000000000000000ffffffff0000000000000000000000000000000000000000000000ff00000000000000000000000000ffffffffffffffffffffff00000000000000000000ffffffffffffff0000ffffffffffffffffff0000000000000000ffffff00ffffffffffffffffffff00ffffffffffff0000ffffffffffffffffff0000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffffff0000ffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000ffffffffffffffffffffffffffffffffffffffff000000000000000000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000ff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffff0000000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000ff0000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000ffff00000000000000000000000000000000ffffffffffffff00000000000000ff0000000000ffffffffffffff000000ffffffffff00000000000000000000ffffffffffffffffff0000ffffffffffffffff0000000000ffffffffffffffff0000ffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff000000000000000000ff000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000ffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff00000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000ffffffffffffffffffffffffffffffffffffffffff0000000000000000000000ffffffffff0000000000ffffffffffffffff0000ffffffff00000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffff0000000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffff0000ffffffff000000000000000000000000000000000000ffffff00000000000000ffff00000000000000ffffffffffffff00000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000ffffffffffffff000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000ffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff000000000000000000000000000000000000000000ffffffffff000000000000000000000000000000000000000000000000000000ffffffff0000000000000000ffffffffffffff00000000ffffff00000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffff0000000000000000000000000000000000ff00000000000000000000000000000000ffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff000000000000000000ffffffffffffffffffffffffffffffffffff00000000000000ff00000000000000ffffffffffffffffffffffffff0000ffffffffffff00000000000000000000ffffffffff0000000000000000000000000000000000000000ffffffffffffffffff0000ffffffffffffffffff000000000000ffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000ffffffffffff0000000000000000000000000000000000000000000000000000ffffffffff00000000000000000000ffffffffffff00000000ffffffffffffffff00000000000000000000ff0000000000000000ffffffff00ffffffffffffff0000000000000000000000ffffffffff000000000000000000000000000000ff00000000000000000000000000000000ffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff00000000000000ffffffff000000000000000000ffffffffffffffff00000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000ffffffff0000ffffffffffffffffff00000000000000ffffffffff000000000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000ffffffffff00000000000000000000000000000000000000000000000000000000ff00000000000000000000000000000000ffffff00000000000000000000ffffffffffffffff000000000000000000000000000000000000000000ffffffffffffffffff000000000000ffffffffffffffff000000000000000000000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffffffff000000000000000000000000000000000000000000000000000000000000ffff00000000000000000000ffffffffffffff00000000000000000000ffffffffffffffff000000000000000000000000000000ffffffffffffffffffff0000000000000000ffffff00000000000000000000000000000000ffffffff0000000000000000000000000000000000ffffffffffff000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff00000000000000000000ffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff00000000ffffffff00000000000000000000000000000000ffffff000000000000000000000000000000000000000000000000ffff00000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000000000ffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff00000000000000000000ff00000000000000000000000000000000000000ffffffffffff0000000000000000000000000000000000ffffff00000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000ffffffffffffffff000000000000000000000000ffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffffffffffffffffff000000000000000000ffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff0000000000000000ffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000ffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000ffffffffffffff0000000000000000ffffffffffffffffffffffffffffffffffffffffff0000000000000000ffffffffffffffffffff00000000000000000000000000ffffffffffffffff0000000000000000000000000000ffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000ff00000000000000000000ffffffffffffff0000000000ffffffffffffffffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000000000000000000000ffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000ffffff0000000000000000000000ff0000000000000000000000ffffffffffffffff000000ffffffff00000000000000000000ffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000000000000000ffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff000000000000000000000000ffff000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffffffffffffff00000000000000000000000000ffff000000000000000000000000ffffffffffffff0000ffffffffffffff0000000000000000000000ffffff0000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000ffffff0000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000000000000000000000000000000000ffffffff000000000000000000000000ffffffffff000000000000ffffffffffffff000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000000000000000ffffffffffffffffff0000000000000000000000000000ffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000ffffffffff000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000ffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffff000000000000000000000000ffffff000000000000000000ffffffffffffff000000000000000000ffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000ffffffffffffffffffffffffffff0000ffffffffffffffff000000000000ff00000000000000000000000000000000ffffffffffffff00000000000000ffffffffffff0000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffff0000000000000000000000ffffffffffffff000000000000000000000000ffff00000000000000000000000000ffffffffffffff0000000000ffffffffffffffffffffffffffffffffffffffffff0000000000000000ffffffffffffffff000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffff0000ffffffffffffffff000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000000000ffffffffffffff0000000000000000000000000000ffffffff00000000000000000000ffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000ffffffffffffffffffffff0000000000000000ffff000000000000ffffffffffff00000000000000000000000000000000ffffffffffffff0000ffffffffffffffffff0000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000ffffffffffffffffffffffffffff000000000000000000000000000000000000ffffffffffffffff000000000000000000000000ffffffffffffff0000000000000000000000ffffff0000ffffffffffffffffffffffffffffffffffffffffff0000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000ff0000ffffffffffffffffffffff000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000ffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000ffffffffffffff000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000ffffffffffff0000000000000000000000000000000000ff0000ffffffffffffffffffffffff0000000000ffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000ffffffffffff000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000000000000000ff00000000000000000000000000000000000000000000ffffffff0000000000000000000000000000ffffffffffff00000000000000000000000000000000000000000000ffffffffffffffffffffffffff000000ffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff00000000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000ffffffffffffff0000000000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000ffffffffffff000000000000000000000000000000000000ffffffffffffffffffffffff0000ffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffff000000000000000000000000000000ffffffffffff0000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000ffffff0000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffff000000000000000000000000000000000000000000000000ffffffffffffff000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffff0000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000ffff000000000000000000000000ffffffffffffff0000ffffffffffffffffffffffffffffffffffff0000000000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000ffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000ffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000ffffffff000000000000000000ffffffffffffffffffffffffffff0000000000000000000000ffffff00000000000000000000000000ffffffffff0000ffffff000000ffffffffffffff0000ffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff000000000000ffffffffffffffff0000000000000000000000000000000000ffffffff00000000000000000000ffffff00000000000000000000000000000000ffffffffffffff000000000000000000000000000000ffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000ffffffffffffffff0000000000000000000000ff00000000000000000000000000000000000000000000000000000000000000ffffffff00000000000000000000000000ffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000ffffffffffffffffff0000000000000000000000ffffffffffff000000000000ffff0000000000000000000000000000000000000000000000ffffffff0000000000000000000000000000ffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffff000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff0000000000000000000000ffffffffffff00000000000000000000000000ffff0000ffffffffffffffffffffffffffffffff00000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffff0000000000ffffffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000ffffffffff000000000000000000000000000000ffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000ffffffffff0000000000000000000000000000000000ffffffffffff0000000000000000000000ffffffffffffff00000000000000000000000000ff0000ff00000000ffffffffffffff000000ffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffff000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000ffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000ffffffffffffffff000000000000000000000000ffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffff00000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffff00000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff0000000000ffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff000000ffffffffffffffff000000000000ffffffffffffff00000000ffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffff00000000000000ffffffff000000000000000000000000000000000000ff000000000000000000000000000000ffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000ffffffffffffffffffffff000000000000000000000000000000000000000000ffff000000000000000000000000000000ffffffff0000ffffffffffffffffffffffffffffffffffffffff000000ffffffffffffffffffffffffffffffff00ffffffff000000ffffffffffffffffffffffffffffffffffffffff0000000000000000ffffffffffffff000000000000000000000000000000000000ffffffffffff0000000000000000000000000000ff00000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffff0000ff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000ffffffffffffff00000000ffffffffffffffff0000ffffffffffffffffffffffff0000000000000000000000ffffffffffffffffffffff00ffffffffffffffffff0000ffffffffffffffffffffffffff00000000000000000000ffff0000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff000000000000000000000000000000000000000000000000000000ffffffffffff00000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffff0000000000000000000000ffffffffffffff0000000000ffffffffffffff0000000000ffffffffffff0000ffffffffffff00ffffffffffffffffffffffffffff0000000000000000ffffffffffffffffffffffffffffff0000000000000000000000000000ffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000ffffffffffffffff0000000000000000ffffffffffffffffffffffff0000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffff00000000000000000000000000000000000000ffffffffffffff00000000ffffffffffffffffff000000ffffffffffffffffffffffffffffffff000000000000ff00ffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffff0000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000000000000000000000000000ffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff0000000000ffffffffffffffffffff000000ffffffffffffffffffff00000000000000000000000000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000ffffffffffffffffffff00000000000000000000000000000000000000000000ffffffffffffffffffffffff000000000000000000000000000000000000000000000000ffffffffffffffff00000000ffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000ffffffffffffffffff00000000ffffffffffffff000000000000ffffffffffff0000ffffffffffffff0000000000000000000000ffffff0000ffffffffffffffffffffffffffffffffffff00000000000000000000000000ffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffff0000ffffffffffffff0000000000000000000000000000000000000000ffffffffffffffffffffffffff000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffff00000000000000ffffffffffffffffffffffff000000000000000000ffff000000000000000000000000000000000000ff00000000000000000000000000000000000000ffffffff0000ffffffff00000000000000000000000000000000000000ffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000ffffffffffffffff0000000000ff0000ff000000000000000000000000000000000000000000ffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff000000000000ffffffffffffffffff0000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000ffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffff000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000ff000000ffffffffffffff0000000000000000ffffffffff000000000000000000000000ffffffffffffffff0000000000ff00000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000ffffffffffffffff000000ffffffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff00000000000000ffffffffffffffffff000000000000000000ff0000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000ffffffffffffffffffffffffff00000000000000000000000000000000000000000000ffffffff000000000000000000000000000000000000000000000000000000ffffffffff000000000000ffffffffffffffffff00000000000000ffffff0000000000000000000000000000000000000000ffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff0000000000ffff00000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000ffffffffffffffffffffffff0000ffff00000000000000000000000000000000000000ffffffff000000000000000000000000ffffffffffffffff00ffffffffffff0000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffff0000000000000000ffffffffffffffffff00000000000000000000000000000000000000000000ff0000ffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000ffffffffffff0000000000000000000000000000ffffffffffffffffffffff000000000000000000000000000000000000000000ffffffffffffffffff0000000000000000ffffffffffffff0000ffffffffffff0000ffffffffffffffff00000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffff000000000000ffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000000000000000000000000000000000000000000000000000ffffffffff0000ffffffffffffffffff000000000000000000000000000000000000ffffffffff0000000000000000000000000000000000ffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffff00000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000000000ffffffffffffffffffff0000000000000000ff0000000000000000000000ffffffffffffffffff000000ffffffff00000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff00000000000000ffffffff0000000000000000000000ffffffffffffffff000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff00000000000000000000ffffffffffff00000000ffffffffffffffffff000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff000000000000000000000000ffffffffffffff000000ffffffffffffffff000000000000000000000000000000ffffffffffffffff0000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffffffff000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffffffffffff000000000000ffffffffffffffff00000000000000000000000000ffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000ffffffffff000000000000000000ffffffffffffffff0000000000000000ffffffff00000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000ffffffffffffff00000000000000000000000000ffffff00000000000000000000000000000000000000000000000000000000ff000000000000000000000000ffffffffffffffffffffffff000000000000000000ffffffffffffffffffffff0000000000ffff000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff0000ffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffff000000000000ffffffffffffffffffffffff000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000ffff0000000000000000000000000000ffffffffffffffff000000ffffffffffffffff00000000000000000000000000000000000000000000ffffffffffffff000000000000ffffffffffffffffffff000000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000ffffffffff000000ffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000ffffffff0000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000ffffffffffffffff000000000000ffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000ffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000ffffffffffffffffffffffffffffffff0000000000000000000000000000ffffffffffffffffffffff00000000000000000000000000000000ffffffffff000000000000000000ffffffffffffffffffffff000000000000000000000000000000000000000000000000000000ffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff000000000000ffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000ffffffffffffffff00000000ffffffffffffff000000000000ffffffffffffff000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000ffffffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000ffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff0000ffffff000000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffff0000000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000ffff000000000000ffffffffffffffff00000000ffffffffffffffff0000000000000000000000000000000000ffffff000000000000ffffffffffffffff000000000000000000000000000000ffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000ffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff000000000000000000000000ffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000ffff000000ffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000ffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff00000000000000000000000000ffffffffffffffff000000000000000000000000000000ffffffffffffff000000ffffffffffffffff0000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000ffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000ffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffff0000000000000000000000000000000000000000000000000000ff0000ff00000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff000000000000000000000000000000ffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff0000000000000000000000000000000000000000ffffffffffffffffff0000000000000000000000000000ffffffffff0000ffffffffffffffff000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffff0000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000ffffff0000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff000000000000ffffffff00ffffffffffffffff00000000000000000000ffffffff00000000000000000000000000000000000000ffffffffffffffff0000000000000000000000ffffffff0000000000000000ffffffffff00000000000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000ffffffff00000000000000000000000000000000000000ffff0000000000000000000000ffffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff000000000000000000000000000000ffffffff000000000000000000000000000000ffffffffffffffff000000000000000000000000000000ffffffff000000000000000000000000000000000000000000ffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000ffffff00000000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff0000000000000000000000ffffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffffffffff000000000000ffff00ffffffffffffffff000000000000000000000000000000000000ffffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000ffffffffffffffffff0000000000000000000000000000ffffffffffffffffffffffffffff000000000000000000000000000000000000000000ffffffffffff0000ffffffffffffffff000000000000000000000000000000ffffffffffffffff000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000ffffffffffffffff000000000000ffffffffffffff0000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000ffff0000000000000000000000000000ff000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000000000000000000000ffffffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000ffff00000000000000ffffffffffffffff00000000000000ffffffff00ffffffffffffffffff000000ffffffffffffff000000949d9da1805a239890000000bef800000000000000f0000000000000000000000000ffffffffffffffff00000000ffffffffffff000000000000000000000000ffffffffffffffff000000000000000000ffffffffffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff00000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000ffffffffffff00000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffff00000000000090000000f8e7219890000000e098948d000000ffffffffffffffff000000000000000000000000000000000000ffffffff00000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffffffff0000ffffffffffff000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffff0000000000ffffffffffff000000000000ffffff0000000000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffff0000ffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffff00000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000ffff00000000000000000000ffffffffffffffffff00ffffffffffffffffffffffff0000ffffffffffff000000000000ffffffffffff000000000000ff0000ff000000000000ffffffffffffffff00000000000000000000000000000000000000ffffffffffffffff000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff00ffffffff000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff0000000000ffffffffffffff000000ffffffffffffff0000000000ffffffffffffff000000000000000000000000000000000000000000000000ffffffffffffffff0000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff000000000000000000000000000000000000000000000000ffffffff0000000000000000000000000000000000000000000000000000000000ffffffffff00ffffffffffffffffff0000000000000000000000000000000000ffffffffffffffff00000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000c8f98889000000ff00000000ffffffffffffff000000000000ffffffffffffff00000000000000ffffffffffffffff0000000000000000000000000000000000000000000000ffffffffffffff0000ffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000585b2398900000006d0000000000000058b511989000000000ffffffff000000000000000000000000000000000000ffffff000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff0000000000000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffff0000000000000000ffffffffffffffff0000000000000000000000ffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010800c1400000fd0120000000000000818000ffffffffff0000000000ffffffffffffffffffff0000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000ffffffffffff00000000000000000000000000000000000000000000000000ffffffffffffff00000000ffffffffffff00000000000000ffffffff00000000ffffffffffffff000000000000000000000000c1010200f1100000e1010200f1200000f1010400e1400000f900000000ffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000ffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000ffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000ff00000000000000ffffffffffffff00000000ffffffffffffff00000000ffffff0000008100c180fd04000081808100fd080000c1400100f9100000000000000000000000ffffffffffffffffffff0000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000ffffffffffffff00000000ffffffffffffff00000000000000000200e180000100000200e180000200008200c180ff04000000000000000000000000ffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000ffffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffff0000000000ff000000000000000000000000ffffffffffffff000000000000000000000000ffffffffffffffff00000000000000000000ffff00000000ffffffffffffff00000000ffffffffffffff000000e140000200e14000c140000200e14000c180000200e14000810000ffff000000000000000000ffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff000000000000ffffffffffffff0000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff00000000ffffffffffffff00000000ffffffffff000000f908000200e14000f910000200e14000f120000200e140000000ffffff00000000000000000000000000ffffffffffffffffff0000ffffffffffff000000000000000000000000000000000000000000ffffffffffffffffffff0000000000000000000000000000000000000000000000000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffff00000000000000000000000000000000000000000000000000ffffffffff000000ffffffffffffffff000000000000000000ffffffffffffff00000000ffffffffffffff00000000ffff00008000ff02008200c18000ff04000200e18000fd08000200e1400000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000ff0000000000000000000000000000000000ffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffff00ffffffffffffff000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000ffffff0000000000000000000000ffffffffffffff00000000ffffffffffffff0000000000010000008180c14001000000810081808180000002008100c10000ffffffffffffffff0000000000000000000000000000ffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000000000000000000000000000000000ffffffffff00000000000000000000000000000000000000ffffff00000000ffffffffffffff00000000ffffffffffffff00000108000000e120f10104000000e140e10102000000c180c101000000000000ffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffff00000000000000000000ffffffffffffffff0000ffffff00000000000000ffffffffffffff000000ffffffffffffffff000000ffffffff0000000000000000f908008180000000f910ff0120000000f120f90000ffffffffffffffffffffffffff0000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffff000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000ffffffffffffffff000000ff000002000000000000ff02000000000000ff04000000000000fd080000000000000000000000000000ffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000ffffffffffff0000ffffffffffffffffff00000000ffffffff000000000000ffffffffffffff00ffffffffff0000ff0000000000000000000000000000ffff00000000000000000000000000000000000000ff00000000000000000000000000000000000000000000ffffff00ffffffffffffffff000000000000000000000000ffff000000ffffffffffffffff000000ffffffffffffffff00000000c180000000000000818000000000000081000000000000000000ffffffffffffffffffffffffffffffffff00000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffff00000000ffffffffffffffff0000000000000000000000ffffff00000000000000000000000000ff00000000ffffffffffffffffffffffffffff00000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffff0000000000000000000000000000000000ffffffffffff00000000000000ffffffffff0000ffffffffffffffffff0000ffffffffffffff00000110f110000000fd0120f120000000000100e1400000000000000000000000000000000000000000000000000000ffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000ffffffff0000ffffff000000000000ffffffffffffffff0000ffff0000ffffffffffffffffffff0000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000ffff00000000000000000000000000000000000000000000ffffffffffffffff0000ffffffffffffffffff0000ffffffff0000c10102fd04000000c10104fd08000000e10108f910000000f1000000ffffffffffffffffffffffffffffffffffffffffff0000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffff00000000ffffffffffffffff0000000000000000ffff0000000000ffffffffffffffffffff0000ffffffffffff000000000000ffffffffff0000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff00ffffffffffff000000000000000000ffffffffffffffffff0000ffffffffffffffffff0000ff00000002008100010000008100010002000000813f02ff040000000000ff0000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000ff00000000000000ffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffff0000ffffffffffffffffff0000ffffffffffffffffff00000000d7fe00000000000000c8f9888900000000c8f9888900000000000000000000000000ffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff000000ffffffffffffffffff00000000ffffffffffffffff0000000000ffffffffffffffffffffffffffffff00000000000000ffffffffffffff000000ffffffff0000ffffff000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000ffffffffffffffff00000000000000000000000000000000ffffffffffff0000ffffffffffffffffff0000ffffffffffff0000ffffffff000000f11000000400c180f1200000305b239890000000ffffffff0000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffff000000000000ffffffff0000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000000000000000ff000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff0000ffffffffffffffffff0000ffffff0000ffffffffffffffffff000000ffffffffffffff0000000000ff000000000000000000000000000000000000000000ffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff0000000000ffffffffffffffff0000ffffffffffffffffff00000000000000000000ff00000000ffffffffffffffffffffffff000000000000000000000000000000ffffffff00000000000000000000000000000000000000000000000000ffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ff0000ffffffffffffffffff0000ffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffff000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffff0000ffffff0000000000000000ffffffffffff000000000000ffffffffffffffffff0000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000ffffffffff0000000000000000000000000000000000ffffffff0000ffffffffffffffffff0000ffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000949d9da1f858239890000000bef800000000000000f000000000000000000000ffffffffffffffffffff0000000000ffffffffff0000ffffff0000000000000000000000ffffff0000ffffffffffffffffffffffffffffffffff0000000000000000ffffffffffffffffff000000000000000000000000000000000000000000ffff000000000000000000000000ffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000ffffffffffffffffff0000ffffffffff0000ffffffffffffff00ffffffffffffffffffffffffffffffffff000000ffffffffffffffffff0000000000000000000000000000000000ffffff00000000000090000000f8e7219890000000e098948d0000ffffffffffff000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffff00000000ffffffff0000ffffffffff0000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff0000ffffffffffffffffff0000ffff0000000000ffffffffff0000000000ffffffffffffff000000ffff0000000000000000000000000000000000000000000000000000000000ffffffffff0000000000ffffffffffff000000000000ffffff0000000000000000ffffffffffffffffffffff000000000000ffff000000000000000000000000ffffffffffffff0000ffffffffffffffffff00000000000000000000ffffffffffffffffff0000000000ffffff0000ffff0000000000ffffffffff0000000000ffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff000000000000000000c8f988890000000000000000ffffffffffff000000000000ff000000ffffffffffffffff000000000000000000000000000000000000ffffffffffffffffffffffffff000000000000000000000000ffffffffffffffffffffff000000000000000000000000000000000000000000ffffffffff000000ffffffffff00000000000000000000000000000000ffffffffff0000000000000000ffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff0000000000000000000000000000000000000000000000000008ae809cff00000000c8f98889000000e829429cff00000000000000000000000000ffffffffffffffffffffffff000000000000000000000000000000ffffffffffffffffffff000000000000000000000000ffffffffffffff0000ffff00000000ffffffffffffffffff00000000ffffffffffffffff00ffffffff000000000000ffffffffffffffffffffffffffff0000000000000000000000000000ffffff00000000000000000000000000009000000018d21f9890000000bef800000000000000f00000000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000044c893b8c801f7500585b2398900000008d00000000000000000000000000ffffffffffffffff000000000000000000000000000000ffffffffffffff000000000000000000000000ffffffffffffffffffffffffffffff000000000000000000000000000000ffffffffffff0000ffffffffffffffffffffffffff00000000ffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000009bcd009c979a979b8e8d00928c00531f9890000000c8d21f980000000000ffffffffffffffffff000000000000ffffffffffffff00000000ffffffffffffffff00000000000000000000000000000000000000188145989000000000c8f988890000003b8c801f7500070000ffffffffffffffffffffffffffffffffffffffffffff0000000000000000ffffffffffffffffffffffffffff000000ffffffffffffff00000000000000ffff0000ffffffffffffff000000000000000000000000ffffffffffffffffffffffffff0000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000f9888900000000000000cdd4cece000000000000000000009a0000ffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffbe900488ac80ffc2305b2398900000005f0000000000000000000000000000ffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000ffffffff00000000000000000000000000000000000000ffffffffffffffffff0000ffff0000ffffffffffffffffffffffffff000000000000ffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000047239cff00000000d63698900000002096229cff00000000c8000000000000000000ffffffffffffffff00000000000000ffffff000000000000000000000000ffffffffffffffffff0000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffffff000000000000000000000000000000000000000000ffffffffffffffffffffffffff00000000ffffff0000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000422ca5ff000000d8d21f9890000000a5000000000000006000000000ffffffffffffffff0000000000000000000000000000000000ffff00000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ff000000000000000000ffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000ffffffffffffff00ffffffffffffffff000000ffffffffffff00ffffffffffff000000000000000000000000000000ffffffffffff000000000000000000000000000000000000000000000000000000000000007f00000000000000d85823989000000000c8f98889000000000000000000000000000000ffffffffffffffffff000000000000000000000000000000000000000000000000000000ffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000ff0000000000000000000000000000000000000000ff00000000000000000000000000000000000000000000000000000000ffff0000ffffffffffffff000000ffffff000000000000000000ffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000ffff08d31f98900000006d0000000000000070d41f989000000000000000000000ffffffffffffffffff0000000000000000000000000000ffffffffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffff0000000000000000000000ffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff00000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff00000000000000000000ffffffffff00000000000000000000000000000000ffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff0000000000000000000000000000000000ffffffffffffffffffffff00000000000000000000ffffffff0000ff00000000000000000000ffffffffffffffffff000000000000000000000000000000000000ffffffffffffffff0000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffff00000000000000000000000000ffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff0000000000000000000000000000ffffffffffffffffffffffff00000000000000000000ffffff00000000000000000000000000000000000000ffffffffffffffff0000ffffff000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000008900000000c8f98889000000000000000000000000000000000000000000ffffffff000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff00000000000000000000ffff0000ffffffff0000000000000000000000ffffffffffffffffff00000000000000000000000000000000000000000000ffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffff000000000000000000000000000000ffffffffffff0000000000000000000000009dff00000000000000c8f988000000000000000000000000000000000000000000000000000000ffffff0000000000000000000000000000000000ffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000ff0000ffffffffff000000000000000000000000000000ffffffffff0000000000ffffffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000200000000fd98d41f9890000000000000ffffffffffffffffff0000000000000000ffffffffffffff00000000ffffffffffff00000000000000000000000000000000000000ffffff000000ffffffffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff000000000000000000000000ffffffffffffffff000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffff00000000000000000000000000000000000000ffffff00000000000000000000000081200000f9200200000000ff0000ffffffffffffff0000000000000000ffffffffff000000000000000000000000000000000000000000ffff0000000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff0000000000000000000000ffffffffffffffffffff000000000000000000000000ffffff0000ffffffffffffffffffffffffffffffffffffff0000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000f9012000fd012000ff01200000000000000000000000000000ffff00000000000000000000000000ffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000ffffffffffffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000e1040000f1012000f1012000000000000000000000000000000000000000000000ffffffffffffff000000ffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000000000ffffffffffffffffffffffff0000000000000000ff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000400000e1400000e1200000e1100000ffffffffffffff0000000000000000ffffffffffff00000000000000000000000000000000ffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff0000000000000000ffffffffffffffffffffffffffff00000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000ffffffffffffff000000000000000000000000c1800000c1800000c1800000c10000ffffffff00000000000000ffff0000000000000000000000000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000000000000000ffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000c1800000c1800000c180000000000000000000000000ffffffffff0000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff000000000000ffffffffffffffffffffffffffffffffff00000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000ffffffffffffff00000000000000000000000000000000000000000000000000000000c1800000c1800000c180000000000000000000000000000000000000ffffffffffffff0000000000000000000000ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000000000000000000000ffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffff000000000000000000000000000000000000000000000000000000000000000000800000c1800000c1800000c1800000ffff00000000000000000000000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffff00000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000ffffffff0000c1800000c1800000c1800000c10000000000000000ffffffffffffff000000000000000000ffffffffffff000000000000000000000000000000000000000000000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000000000000000000000000000ffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000ffffffffffffff00000000000000c1800000c1800000c1800000000000000000ffffffffffffffffff000000ffffffffffffff00000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff00000000000000000000ffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000ffffffffffffff00000000000000000000000000888900000000818000008180000000000000000000000000000000000000ffff00000000000000000000000000000000000000000000000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff00000000000000000000ffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000c8f9888900000000c8f900000000000000000000000000000000000000000000000000ffffffffff000000000000000000000000000000000000000000000000000000000000000000ffffff000000000000000000000000000000000000000000000000000000000000000000ffffff00000000000000000000ffffffffffffffffffffffff00000000000000ffffffffffffffffffffffffffffffffffffffff0000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000d41f9890000000effe00000000000000ffffffffffffffffff00000000000000ffffffffffffff000000000000ffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff00000000000000000000ffffffffffffffffffffff0000ffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff00000000000000000000000000000000000000000000000000000000000000000000ffffffffff2000000100000070000000ffffffffffffffffff0000000000ffffff0000000000000000000000000000000000000000ffffffffff0000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff00000000000000000000ffffffffffffffffffff00000000000000000000000000ffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff0000ffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffff000000000000000000000000000000000000ffffffffffffff0000000000000000ff0000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff00000000000000000000ffffffffffffffffff0000ffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000ffffffffffffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffff0000000000000000000000000000000000000000ffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff00000000000000000000ffffffffffffffff0000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000000000000000ffffffffffffffffffffffffff0000ffffffffffff000000000000000000ffffffffffffffffffffffffff000000000000ffffffffffffffff000000ffff00000000000000ffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000ffffffffffffff000000ffffff0000ffffffffffffffffffffffffff000000000000000000000000000000000000000000ffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff00000000000000ffffffffff0000000000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff00000000000000000000000000ffff0000ffffffffffffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff000000ff00000000000000000000000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffff0000000000ffff00000000000000000000ff0000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffff0000ffffffffffffffff00000000000000ffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffff0000ffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff0000ffffffffffffffffffffffffff0000ff0000000000000000000000000000ffffffffffffffffffffffffff0000000000000000000000000000000000ffffff000000000000ffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000000000000000ffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff0000ffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000000000ffffffffffffffffffffffffff0000ffffffff00ffffffffffffffff0000ffffffffffffffffffffffffff00000000000000000000000000000000000000000000ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffff0000ffffffffff000000000000000000000000000000000000000000000000ffffffffffffff000000000000000000000000000000ffffffffffffffffffffffffff000000000000000000ffffffffffff0000ffffffffffffffffffffffffff0000ffffffff00000000000000000000000000ffffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff0000ffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff0000ffffffffffffffffffffff0000ff0000000000000000000000000000000000ffffffffffffff00000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffff0000000000000000000000ffffffff0000ffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffff0000ffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff000000ffffffffffffffffffff00000000000000000000ffffffffffffff0000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000000000000000000000000000000000ffffffffffffffffffffffffff0000000000000000000000000000000000ff0000000000000000000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffff0000000000ffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffff0000ffffffffffffffffffff0000000000ffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000ffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!21 &4471257748847163473
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: nt-pixel-no-1 Material
+  m_Shader: {fileID: 4800000, guid: 128e987d567d4e2c824d754223b3f3b0, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _FaceTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 3185257418880517708}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _CullMode: 0
+    - _MaskSoftnessX: 0
+    - _MaskSoftnessY: 0
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _VertexOffsetX: 0
+    - _VertexOffsetY: 0
+    m_Colors:
+    - _ClipRect: {r: -32767, g: -32767, b: 32767, a: 32767}
+    - _FaceColor: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
